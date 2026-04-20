@@ -10,4 +10,5 @@ Project scaffold for learning-based speckle correction on paired X-ray ghost ima
 - `evaluation/`: test-set evaluation, image export, and result summaries
 - `scripts/`: orchestration helpers
 - `artifacts/`: generated split files, checkpoints, and evaluation outputs
-
+- `logs/`: training logs
+- `raw_data/`: Raw speckle data collected by the Shanghai Synchrotron Radiation Facility. Not included in this repository due to data sharing restrictions.
