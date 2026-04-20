@@ -1,0 +1,36 @@
+{
+  "seed": 42,
+  "counts": {
+    "train": 2,
+    "val": 1,
+    "test": 1
+  },
+  "splits": {
+    "train": [
+      {
+        "id": "0196",
+        "input_path": "/Users/spnbb/Documents/Ghost Imaging/ghost imaging data/diffr/diffr_0196.tiff",
+        "target_path": "/Users/spnbb/Documents/Ghost Imaging/ghost imaging data/direc/direc_0196.tiff"
+      },
+      {
+        "id": "0894",
+        "input_path": "/Users/spnbb/Documents/Ghost Imaging/ghost imaging data/diffr/diffr_0894.tiff",
+        "target_path": "/Users/spnbb/Documents/Ghost Imaging/ghost imaging data/direc/direc_0894.tiff"
+      }
+    ],
+    "val": [
+      {
+        "id": "0892",
+        "input_path": "/Users/spnbb/Documents/Ghost Imaging/ghost imaging data/diffr/diffr_0892.tiff",
+        "target_path": "/Users/spnbb/Documents/Ghost Imaging/ghost imaging data/direc/direc_0892.tiff"
+      }
+    ],
+    "test": [
+      {
+        "id": "1026",
+        "input_path": "/Users/spnbb/Documents/Ghost Imaging/ghost imaging data/diffr/diffr_1026.tiff",
+        "target_path": "/Users/spnbb/Documents/Ghost Imaging/ghost imaging data/direc/direc_1026.tiff"
+      }
+    ]
+  }
+}

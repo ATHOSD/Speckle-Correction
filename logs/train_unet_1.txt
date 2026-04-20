@@ -1,0 +1,621 @@
+nohup: ignoring input
+Using device: cuda
+Training model: baseline_unet
+epoch=1 train_loss=0.099277 val_loss=0.080437
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=2 train_loss=0.039080 val_loss=0.019830
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=3 train_loss=0.019168 val_loss=0.014341
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=4 train_loss=0.012479 val_loss=0.009534
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=5 train_loss=0.007290 val_loss=0.005150
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=6 train_loss=0.004849 val_loss=0.004476
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=7 train_loss=0.004071 val_loss=0.003521
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=8 train_loss=0.003345 val_loss=0.003053
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=9 train_loss=0.003038 val_loss=0.002853
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=10 train_loss=0.002877 val_loss=0.002767
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=11 train_loss=0.002771 val_loss=0.002707
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=12 train_loss=0.002686 val_loss=0.002670
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=13 train_loss=0.002662 val_loss=0.002598
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=14 train_loss=0.002605 val_loss=0.002605
+epoch=15 train_loss=0.002587 val_loss=0.002546
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=16 train_loss=0.002519 val_loss=0.002493
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=17 train_loss=0.002500 val_loss=0.002560
+epoch=18 train_loss=0.002540 val_loss=0.002444
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=19 train_loss=0.002456 val_loss=0.002489
+epoch=20 train_loss=0.002446 val_loss=0.002431
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=21 train_loss=0.002432 val_loss=0.002415
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=22 train_loss=0.002506 val_loss=0.002466
+epoch=23 train_loss=0.002445 val_loss=0.002376
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=24 train_loss=0.002406 val_loss=0.002378
+epoch=25 train_loss=0.002439 val_loss=0.002365
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=26 train_loss=0.002383 val_loss=0.002389
+epoch=27 train_loss=0.002400 val_loss=0.002397
+epoch=28 train_loss=0.002384 val_loss=0.002375
+epoch=29 train_loss=0.002378 val_loss=0.002333
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=30 train_loss=0.002381 val_loss=0.002345
+epoch=31 train_loss=0.002338 val_loss=0.002298
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=32 train_loss=0.002328 val_loss=0.002402
+epoch=33 train_loss=0.002334 val_loss=0.002351
+epoch=34 train_loss=0.002343 val_loss=0.002307
+epoch=35 train_loss=0.002327 val_loss=0.002372
+epoch=36 train_loss=0.002308 val_loss=0.002307
+epoch=37 train_loss=0.002305 val_loss=0.002342
+epoch=38 train_loss=0.002344 val_loss=0.002362
+epoch=39 train_loss=0.002328 val_loss=0.002323
+epoch=40 train_loss=0.002338 val_loss=0.002443
+epoch=41 train_loss=0.002343 val_loss=0.002354
+epoch=42 train_loss=0.002345 val_loss=0.002312
+epoch=43 train_loss=0.002321 val_loss=0.002268
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=44 train_loss=0.002276 val_loss=0.002278
+epoch=45 train_loss=0.002315 val_loss=0.002245
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=46 train_loss=0.002311 val_loss=0.002249
+epoch=47 train_loss=0.002312 val_loss=0.002243
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=48 train_loss=0.002271 val_loss=0.002262
+epoch=49 train_loss=0.002250 val_loss=0.002264
+epoch=50 train_loss=0.002252 val_loss=0.002202
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=51 train_loss=0.002252 val_loss=0.002190
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=52 train_loss=0.002226 val_loss=0.002292
+epoch=53 train_loss=0.002273 val_loss=0.002412
+epoch=54 train_loss=0.002327 val_loss=0.002551
+epoch=55 train_loss=0.002316 val_loss=0.002212
+epoch=56 train_loss=0.002249 val_loss=0.002223
+epoch=57 train_loss=0.002228 val_loss=0.002198
+epoch=58 train_loss=0.002206 val_loss=0.002179
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=59 train_loss=0.002193 val_loss=0.002307
+epoch=60 train_loss=0.002237 val_loss=0.002244
+epoch=61 train_loss=0.002220 val_loss=0.002184
+epoch=62 train_loss=0.002205 val_loss=0.002180
+epoch=63 train_loss=0.002218 val_loss=0.002165
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=64 train_loss=0.002174 val_loss=0.002146
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=65 train_loss=0.002202 val_loss=0.002174
+epoch=66 train_loss=0.002182 val_loss=0.002178
+epoch=67 train_loss=0.002174 val_loss=0.002126
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=68 train_loss=0.002166 val_loss=0.002144
+epoch=69 train_loss=0.002161 val_loss=0.002150
+epoch=70 train_loss=0.002189 val_loss=0.002167
+epoch=71 train_loss=0.002153 val_loss=0.002131
+epoch=72 train_loss=0.002161 val_loss=0.002116
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=73 train_loss=0.002159 val_loss=0.002142
+epoch=74 train_loss=0.002189 val_loss=0.002165
+epoch=75 train_loss=0.002185 val_loss=0.002194
+epoch=76 train_loss=0.002151 val_loss=0.002118
+epoch=77 train_loss=0.002158 val_loss=0.002168
+epoch=78 train_loss=0.002135 val_loss=0.002093
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=79 train_loss=0.002140 val_loss=0.002268
+epoch=80 train_loss=0.002183 val_loss=0.002147
+epoch=81 train_loss=0.002147 val_loss=0.002151
+epoch=82 train_loss=0.002145 val_loss=0.002122
+epoch=83 train_loss=0.002145 val_loss=0.002131
+epoch=84 train_loss=0.002125 val_loss=0.002076
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=85 train_loss=0.002117 val_loss=0.002109
+epoch=86 train_loss=0.002157 val_loss=0.002124
+epoch=87 train_loss=0.002113 val_loss=0.002187
+epoch=88 train_loss=0.002154 val_loss=0.002127
+epoch=89 train_loss=0.002112 val_loss=0.002135
+epoch=90 train_loss=0.002125 val_loss=0.002107
+epoch=91 train_loss=0.002135 val_loss=0.002101
+epoch=92 train_loss=0.002102 val_loss=0.002133
+epoch=93 train_loss=0.002101 val_loss=0.002140
+epoch=94 train_loss=0.002101 val_loss=0.002123
+epoch=95 train_loss=0.002118 val_loss=0.002121
+epoch=96 train_loss=0.002107 val_loss=0.002078
+epoch=97 train_loss=0.002091 val_loss=0.002104
+epoch=98 train_loss=0.002086 val_loss=0.002058
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=99 train_loss=0.002095 val_loss=0.002073
+epoch=100 train_loss=0.002103 val_loss=0.002124
+epoch=101 train_loss=0.002088 val_loss=0.002092
+epoch=102 train_loss=0.002089 val_loss=0.002104
+epoch=103 train_loss=0.002075 val_loss=0.002058
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=104 train_loss=0.002074 val_loss=0.002086
+epoch=105 train_loss=0.002104 val_loss=0.002061
+epoch=106 train_loss=0.002116 val_loss=0.002088
+epoch=107 train_loss=0.002080 val_loss=0.002088
+epoch=108 train_loss=0.002078 val_loss=0.002054
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=109 train_loss=0.002085 val_loss=0.002034
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=110 train_loss=0.002065 val_loss=0.002056
+epoch=111 train_loss=0.002066 val_loss=0.002065
+epoch=112 train_loss=0.002071 val_loss=0.002059
+epoch=113 train_loss=0.002065 val_loss=0.002124
+epoch=114 train_loss=0.002072 val_loss=0.002066
+epoch=115 train_loss=0.002069 val_loss=0.002048
+epoch=116 train_loss=0.002055 val_loss=0.002169
+epoch=117 train_loss=0.002070 val_loss=0.001998
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=118 train_loss=0.002078 val_loss=0.002108
+epoch=119 train_loss=0.002064 val_loss=0.002044
+epoch=120 train_loss=0.002052 val_loss=0.002076
+epoch=121 train_loss=0.002054 val_loss=0.002085
+epoch=122 train_loss=0.002040 val_loss=0.002027
+epoch=123 train_loss=0.002051 val_loss=0.002071
+epoch=124 train_loss=0.002051 val_loss=0.002009
+epoch=125 train_loss=0.002034 val_loss=0.002012
+epoch=126 train_loss=0.002040 val_loss=0.002074
+epoch=127 train_loss=0.002029 val_loss=0.002020
+epoch=128 train_loss=0.002044 val_loss=0.002023
+epoch=129 train_loss=0.002024 val_loss=0.002025
+epoch=130 train_loss=0.002057 val_loss=0.002056
+epoch=131 train_loss=0.002078 val_loss=0.002241
+epoch=132 train_loss=0.002052 val_loss=0.002072
+epoch=133 train_loss=0.002024 val_loss=0.002031
+epoch=134 train_loss=0.002027 val_loss=0.002026
+epoch=135 train_loss=0.002038 val_loss=0.001989
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=136 train_loss=0.002073 val_loss=0.002017
+epoch=137 train_loss=0.002020 val_loss=0.001988
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=138 train_loss=0.002025 val_loss=0.002025
+epoch=139 train_loss=0.002031 val_loss=0.002019
+epoch=140 train_loss=0.002009 val_loss=0.002013
+epoch=141 train_loss=0.002011 val_loss=0.002017
+epoch=142 train_loss=0.002030 val_loss=0.001993
+epoch=143 train_loss=0.002011 val_loss=0.001991
+epoch=144 train_loss=0.002077 val_loss=0.002025
+epoch=145 train_loss=0.002027 val_loss=0.001986
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=146 train_loss=0.002010 val_loss=0.001987
+epoch=147 train_loss=0.002016 val_loss=0.001998
+epoch=148 train_loss=0.002018 val_loss=0.001971
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=149 train_loss=0.001989 val_loss=0.001993
+epoch=150 train_loss=0.002024 val_loss=0.001978
+epoch=151 train_loss=0.001991 val_loss=0.001944
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=152 train_loss=0.002008 val_loss=0.002003
+epoch=153 train_loss=0.002007 val_loss=0.002082
+epoch=154 train_loss=0.002055 val_loss=0.002061
+epoch=155 train_loss=0.002014 val_loss=0.001992
+epoch=156 train_loss=0.001986 val_loss=0.001955
+epoch=157 train_loss=0.002001 val_loss=0.001940
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=158 train_loss=0.001991 val_loss=0.001937
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=159 train_loss=0.001996 val_loss=0.001958
+epoch=160 train_loss=0.001984 val_loss=0.001943
+epoch=161 train_loss=0.001971 val_loss=0.001994
+epoch=162 train_loss=0.002043 val_loss=0.001997
+epoch=163 train_loss=0.002060 val_loss=0.002125
+epoch=164 train_loss=0.002026 val_loss=0.001968
+epoch=165 train_loss=0.001983 val_loss=0.001989
+epoch=166 train_loss=0.002002 val_loss=0.002175
+epoch=167 train_loss=0.002041 val_loss=0.002085
+epoch=168 train_loss=0.002028 val_loss=0.002106
+epoch=169 train_loss=0.002030 val_loss=0.002037
+epoch=170 train_loss=0.001996 val_loss=0.001973
+epoch=171 train_loss=0.001965 val_loss=0.001957
+epoch=172 train_loss=0.001983 val_loss=0.001966
+epoch=173 train_loss=0.001981 val_loss=0.001933
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=174 train_loss=0.001978 val_loss=0.001997
+epoch=175 train_loss=0.001975 val_loss=0.001973
+epoch=176 train_loss=0.001959 val_loss=0.001970
+epoch=177 train_loss=0.001954 val_loss=0.001960
+epoch=178 train_loss=0.001947 val_loss=0.001938
+epoch=179 train_loss=0.001972 val_loss=0.001985
+epoch=180 train_loss=0.001959 val_loss=0.001899
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=181 train_loss=0.001985 val_loss=0.002002
+epoch=182 train_loss=0.002011 val_loss=0.001924
+epoch=183 train_loss=0.001969 val_loss=0.001914
+epoch=184 train_loss=0.001939 val_loss=0.001926
+epoch=185 train_loss=0.001944 val_loss=0.001936
+epoch=186 train_loss=0.001977 val_loss=0.001919
+epoch=187 train_loss=0.001935 val_loss=0.001894
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=188 train_loss=0.001933 val_loss=0.001919
+epoch=189 train_loss=0.001931 val_loss=0.001936
+epoch=190 train_loss=0.001929 val_loss=0.002014
+epoch=191 train_loss=0.001996 val_loss=0.002009
+epoch=192 train_loss=0.001966 val_loss=0.001947
+epoch=193 train_loss=0.001953 val_loss=0.001939
+epoch=194 train_loss=0.001967 val_loss=0.002005
+epoch=195 train_loss=0.001942 val_loss=0.001992
+epoch=196 train_loss=0.001985 val_loss=0.001919
+epoch=197 train_loss=0.001944 val_loss=0.002085
+epoch=198 train_loss=0.001974 val_loss=0.002037
+epoch=199 train_loss=0.002020 val_loss=0.001995
+epoch=200 train_loss=0.001951 val_loss=0.001895
+epoch=201 train_loss=0.001923 val_loss=0.001873
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=202 train_loss=0.001920 val_loss=0.001885
+epoch=203 train_loss=0.001960 val_loss=0.001971
+epoch=204 train_loss=0.001963 val_loss=0.001943
+epoch=205 train_loss=0.001971 val_loss=0.001909
+epoch=206 train_loss=0.001933 val_loss=0.001869
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=207 train_loss=0.001930 val_loss=0.002021
+epoch=208 train_loss=0.001970 val_loss=0.001929
+epoch=209 train_loss=0.001934 val_loss=0.001964
+epoch=210 train_loss=0.001985 val_loss=0.001929
+epoch=211 train_loss=0.001996 val_loss=0.001907
+epoch=212 train_loss=0.001935 val_loss=0.001852
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=213 train_loss=0.001933 val_loss=0.001893
+epoch=214 train_loss=0.001914 val_loss=0.001879
+epoch=215 train_loss=0.001910 val_loss=0.001864
+epoch=216 train_loss=0.001934 val_loss=0.001920
+epoch=217 train_loss=0.001957 val_loss=0.001924
+epoch=218 train_loss=0.001950 val_loss=0.001875
+epoch=219 train_loss=0.001920 val_loss=0.001894
+epoch=220 train_loss=0.001915 val_loss=0.001905
+epoch=221 train_loss=0.001923 val_loss=0.001932
+epoch=222 train_loss=0.001943 val_loss=0.001890
+epoch=223 train_loss=0.001906 val_loss=0.001847
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=224 train_loss=0.001897 val_loss=0.001970
+epoch=225 train_loss=0.001921 val_loss=0.001917
+epoch=226 train_loss=0.001909 val_loss=0.001927
+epoch=227 train_loss=0.001891 val_loss=0.001900
+epoch=228 train_loss=0.001925 val_loss=0.001849
+epoch=229 train_loss=0.001894 val_loss=0.001877
+epoch=230 train_loss=0.001911 val_loss=0.001895
+epoch=231 train_loss=0.001885 val_loss=0.001848
+epoch=232 train_loss=0.001885 val_loss=0.001857
+epoch=233 train_loss=0.001891 val_loss=0.001883
+epoch=234 train_loss=0.001886 val_loss=0.001880
+epoch=235 train_loss=0.001902 val_loss=0.001960
+epoch=236 train_loss=0.001937 val_loss=0.001858
+epoch=237 train_loss=0.001890 val_loss=0.001918
+epoch=238 train_loss=0.001890 val_loss=0.001840
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=239 train_loss=0.001877 val_loss=0.001834
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=240 train_loss=0.001901 val_loss=0.001863
+epoch=241 train_loss=0.001916 val_loss=0.001924
+epoch=242 train_loss=0.001885 val_loss=0.001955
+epoch=243 train_loss=0.001932 val_loss=0.001929
+epoch=244 train_loss=0.001906 val_loss=0.001951
+epoch=245 train_loss=0.001921 val_loss=0.001936
+epoch=246 train_loss=0.001884 val_loss=0.001839
+epoch=247 train_loss=0.001886 val_loss=0.001971
+epoch=248 train_loss=0.001890 val_loss=0.001911
+epoch=249 train_loss=0.001950 val_loss=0.001941
+epoch=250 train_loss=0.001929 val_loss=0.001936
+epoch=251 train_loss=0.001911 val_loss=0.001881
+epoch=252 train_loss=0.001889 val_loss=0.001889
+epoch=253 train_loss=0.001879 val_loss=0.001868
+epoch=254 train_loss=0.001868 val_loss=0.001843
+epoch=255 train_loss=0.001866 val_loss=0.001837
+epoch=256 train_loss=0.001866 val_loss=0.001848
+epoch=257 train_loss=0.001871 val_loss=0.001890
+epoch=258 train_loss=0.001889 val_loss=0.001887
+epoch=259 train_loss=0.001867 val_loss=0.001869
+epoch=260 train_loss=0.001889 val_loss=0.001851
+epoch=261 train_loss=0.001917 val_loss=0.001934
+epoch=262 train_loss=0.001891 val_loss=0.001873
+epoch=263 train_loss=0.001884 val_loss=0.001995
+epoch=264 train_loss=0.001933 val_loss=0.001929
+epoch=265 train_loss=0.001930 val_loss=0.001866
+epoch=266 train_loss=0.001893 val_loss=0.001866
+epoch=267 train_loss=0.001863 val_loss=0.001871
+epoch=268 train_loss=0.001863 val_loss=0.001912
+epoch=269 train_loss=0.001870 val_loss=0.001905
+epoch=270 train_loss=0.001877 val_loss=0.001823
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=271 train_loss=0.001870 val_loss=0.001803
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=272 train_loss=0.001853 val_loss=0.001861
+epoch=273 train_loss=0.001868 val_loss=0.001815
+epoch=274 train_loss=0.001897 val_loss=0.001822
+epoch=275 train_loss=0.001871 val_loss=0.001817
+epoch=276 train_loss=0.001850 val_loss=0.001876
+epoch=277 train_loss=0.001853 val_loss=0.001929
+epoch=278 train_loss=0.001850 val_loss=0.001845
+epoch=279 train_loss=0.001859 val_loss=0.001880
+epoch=280 train_loss=0.001857 val_loss=0.001826
+epoch=281 train_loss=0.001851 val_loss=0.001858
+epoch=282 train_loss=0.001894 val_loss=0.001830
+epoch=283 train_loss=0.001855 val_loss=0.001833
+epoch=284 train_loss=0.001860 val_loss=0.001867
+epoch=285 train_loss=0.001852 val_loss=0.001823
+epoch=286 train_loss=0.001850 val_loss=0.001813
+epoch=287 train_loss=0.001843 val_loss=0.001824
+epoch=288 train_loss=0.001855 val_loss=0.001843
+epoch=289 train_loss=0.001847 val_loss=0.001838
+epoch=290 train_loss=0.001854 val_loss=0.001819
+epoch=291 train_loss=0.001837 val_loss=0.001875
+epoch=292 train_loss=0.001845 val_loss=0.001799
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=293 train_loss=0.001849 val_loss=0.001830
+epoch=294 train_loss=0.001854 val_loss=0.001774
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=295 train_loss=0.001842 val_loss=0.001873
+epoch=296 train_loss=0.001871 val_loss=0.001945
+epoch=297 train_loss=0.001858 val_loss=0.001819
+epoch=298 train_loss=0.001876 val_loss=0.001973
+epoch=299 train_loss=0.001923 val_loss=0.001920
+epoch=300 train_loss=0.001914 val_loss=0.001821
+epoch=301 train_loss=0.001882 val_loss=0.001764
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=302 train_loss=0.001864 val_loss=0.001818
+epoch=303 train_loss=0.001852 val_loss=0.001824
+epoch=304 train_loss=0.001878 val_loss=0.001822
+epoch=305 train_loss=0.001837 val_loss=0.001853
+epoch=306 train_loss=0.001862 val_loss=0.001798
+epoch=307 train_loss=0.001844 val_loss=0.001879
+epoch=308 train_loss=0.001873 val_loss=0.001884
+epoch=309 train_loss=0.001862 val_loss=0.001846
+epoch=310 train_loss=0.001847 val_loss=0.001958
+epoch=311 train_loss=0.001873 val_loss=0.001819
+epoch=312 train_loss=0.001849 val_loss=0.001852
+epoch=313 train_loss=0.001845 val_loss=0.001778
+epoch=314 train_loss=0.001859 val_loss=0.001953
+epoch=315 train_loss=0.001915 val_loss=0.001807
+epoch=316 train_loss=0.001891 val_loss=0.001789
+epoch=317 train_loss=0.001899 val_loss=0.001885
+epoch=318 train_loss=0.001847 val_loss=0.001811
+epoch=319 train_loss=0.001832 val_loss=0.001858
+epoch=320 train_loss=0.001835 val_loss=0.001790
+epoch=321 train_loss=0.001828 val_loss=0.001877
+epoch=322 train_loss=0.001861 val_loss=0.001809
+epoch=323 train_loss=0.001837 val_loss=0.001848
+epoch=324 train_loss=0.001848 val_loss=0.001861
+epoch=325 train_loss=0.001844 val_loss=0.001824
+epoch=326 train_loss=0.001854 val_loss=0.001922
+epoch=327 train_loss=0.001860 val_loss=0.001782
+epoch=328 train_loss=0.001823 val_loss=0.001761
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=329 train_loss=0.001823 val_loss=0.001803
+epoch=330 train_loss=0.001829 val_loss=0.001859
+epoch=331 train_loss=0.001829 val_loss=0.001822
+epoch=332 train_loss=0.001816 val_loss=0.001844
+epoch=333 train_loss=0.001854 val_loss=0.001838
+epoch=334 train_loss=0.001873 val_loss=0.001902
+epoch=335 train_loss=0.001897 val_loss=0.001898
+epoch=336 train_loss=0.001893 val_loss=0.001854
+epoch=337 train_loss=0.001858 val_loss=0.001812
+epoch=338 train_loss=0.001826 val_loss=0.001813
+epoch=339 train_loss=0.001827 val_loss=0.001871
+epoch=340 train_loss=0.001849 val_loss=0.001789
+epoch=341 train_loss=0.001824 val_loss=0.001796
+epoch=342 train_loss=0.001827 val_loss=0.001820
+epoch=343 train_loss=0.001814 val_loss=0.001801
+epoch=344 train_loss=0.001809 val_loss=0.001797
+epoch=345 train_loss=0.001836 val_loss=0.001813
+epoch=346 train_loss=0.001807 val_loss=0.001812
+epoch=347 train_loss=0.001828 val_loss=0.001840
+epoch=348 train_loss=0.001818 val_loss=0.001789
+epoch=349 train_loss=0.001812 val_loss=0.001827
+epoch=350 train_loss=0.001812 val_loss=0.001848
+epoch=351 train_loss=0.001807 val_loss=0.001821
+epoch=352 train_loss=0.001810 val_loss=0.001862
+epoch=353 train_loss=0.001879 val_loss=0.001857
+epoch=354 train_loss=0.001842 val_loss=0.001836
+epoch=355 train_loss=0.001837 val_loss=0.001804
+epoch=356 train_loss=0.001883 val_loss=0.001962
+epoch=357 train_loss=0.001883 val_loss=0.001816
+epoch=358 train_loss=0.001840 val_loss=0.001824
+epoch=359 train_loss=0.001839 val_loss=0.001822
+epoch=360 train_loss=0.001812 val_loss=0.001792
+epoch=361 train_loss=0.001824 val_loss=0.001794
+epoch=362 train_loss=0.001842 val_loss=0.001745
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=363 train_loss=0.001811 val_loss=0.001796
+epoch=364 train_loss=0.001808 val_loss=0.001756
+epoch=365 train_loss=0.001819 val_loss=0.001702
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=366 train_loss=0.001804 val_loss=0.001787
+epoch=367 train_loss=0.001798 val_loss=0.001789
+epoch=368 train_loss=0.001815 val_loss=0.001794
+epoch=369 train_loss=0.001810 val_loss=0.001773
+epoch=370 train_loss=0.001822 val_loss=0.001781
+epoch=371 train_loss=0.001846 val_loss=0.001845
+epoch=372 train_loss=0.001807 val_loss=0.001812
+epoch=373 train_loss=0.001810 val_loss=0.001770
+epoch=374 train_loss=0.001814 val_loss=0.001795
+epoch=375 train_loss=0.001830 val_loss=0.001801
+epoch=376 train_loss=0.001815 val_loss=0.001843
+epoch=377 train_loss=0.001815 val_loss=0.001814
+epoch=378 train_loss=0.001804 val_loss=0.001835
+epoch=379 train_loss=0.001805 val_loss=0.001786
+epoch=380 train_loss=0.001791 val_loss=0.001725
+epoch=381 train_loss=0.001809 val_loss=0.001828
+epoch=382 train_loss=0.001820 val_loss=0.001746
+epoch=383 train_loss=0.001819 val_loss=0.001758
+epoch=384 train_loss=0.001792 val_loss=0.001757
+epoch=385 train_loss=0.001799 val_loss=0.001771
+epoch=386 train_loss=0.001805 val_loss=0.001755
+epoch=387 train_loss=0.001798 val_loss=0.001824
+epoch=388 train_loss=0.001805 val_loss=0.001790
+epoch=389 train_loss=0.001808 val_loss=0.001810
+epoch=390 train_loss=0.001800 val_loss=0.001782
+epoch=391 train_loss=0.001796 val_loss=0.001789
+epoch=392 train_loss=0.001792 val_loss=0.001698
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=393 train_loss=0.001788 val_loss=0.001818
+epoch=394 train_loss=0.001841 val_loss=0.001888
+epoch=395 train_loss=0.001820 val_loss=0.001815
+epoch=396 train_loss=0.001806 val_loss=0.001814
+epoch=397 train_loss=0.001792 val_loss=0.001778
+epoch=398 train_loss=0.001817 val_loss=0.001864
+epoch=399 train_loss=0.001816 val_loss=0.001787
+epoch=400 train_loss=0.001821 val_loss=0.001786
+epoch=401 train_loss=0.001843 val_loss=0.001850
+epoch=402 train_loss=0.001803 val_loss=0.001791
+epoch=403 train_loss=0.001798 val_loss=0.001740
+epoch=404 train_loss=0.001809 val_loss=0.001775
+epoch=405 train_loss=0.001791 val_loss=0.001768
+epoch=406 train_loss=0.001783 val_loss=0.001777
+epoch=407 train_loss=0.001798 val_loss=0.001774
+epoch=408 train_loss=0.001799 val_loss=0.001765
+epoch=409 train_loss=0.001802 val_loss=0.001802
+epoch=410 train_loss=0.001810 val_loss=0.001761
+epoch=411 train_loss=0.001786 val_loss=0.001761
+epoch=412 train_loss=0.001797 val_loss=0.001799
+epoch=413 train_loss=0.001786 val_loss=0.001745
+epoch=414 train_loss=0.001788 val_loss=0.001726
+epoch=415 train_loss=0.001812 val_loss=0.001822
+epoch=416 train_loss=0.001821 val_loss=0.001911
+epoch=417 train_loss=0.001815 val_loss=0.001809
+epoch=418 train_loss=0.001797 val_loss=0.001893
+epoch=419 train_loss=0.001818 val_loss=0.001821
+epoch=420 train_loss=0.001793 val_loss=0.001861
+epoch=421 train_loss=0.001828 val_loss=0.001761
+epoch=422 train_loss=0.001804 val_loss=0.001750
+epoch=423 train_loss=0.001787 val_loss=0.001716
+epoch=424 train_loss=0.001771 val_loss=0.001716
+epoch=425 train_loss=0.001796 val_loss=0.001791
+epoch=426 train_loss=0.001777 val_loss=0.001828
+epoch=427 train_loss=0.001820 val_loss=0.001820
+epoch=428 train_loss=0.001784 val_loss=0.001783
+epoch=429 train_loss=0.001789 val_loss=0.001764
+epoch=430 train_loss=0.001796 val_loss=0.001813
+epoch=431 train_loss=0.001836 val_loss=0.001897
+epoch=432 train_loss=0.001817 val_loss=0.001752
+epoch=433 train_loss=0.001791 val_loss=0.001826
+epoch=434 train_loss=0.001779 val_loss=0.001699
+epoch=435 train_loss=0.001767 val_loss=0.001745
+epoch=436 train_loss=0.001765 val_loss=0.001798
+epoch=437 train_loss=0.001767 val_loss=0.001771
+epoch=438 train_loss=0.001770 val_loss=0.001901
+epoch=439 train_loss=0.001789 val_loss=0.001738
+epoch=440 train_loss=0.001810 val_loss=0.001739
+epoch=441 train_loss=0.001785 val_loss=0.001755
+epoch=442 train_loss=0.001768 val_loss=0.001761
+epoch=443 train_loss=0.001767 val_loss=0.001738
+epoch=444 train_loss=0.001761 val_loss=0.001732
+epoch=445 train_loss=0.001773 val_loss=0.001735
+epoch=446 train_loss=0.001771 val_loss=0.001695
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=447 train_loss=0.001763 val_loss=0.001702
+epoch=448 train_loss=0.001760 val_loss=0.001734
+epoch=449 train_loss=0.001772 val_loss=0.001733
+epoch=450 train_loss=0.001762 val_loss=0.001702
+epoch=451 train_loss=0.001757 val_loss=0.001659
+Saved checkpoint to artifacts/checkpoints/baseline_unet.pt
+epoch=452 train_loss=0.001774 val_loss=0.001763
+epoch=453 train_loss=0.001761 val_loss=0.001732
+epoch=454 train_loss=0.001754 val_loss=0.001751
+epoch=455 train_loss=0.001782 val_loss=0.001734
+epoch=456 train_loss=0.001771 val_loss=0.001897
+epoch=457 train_loss=0.001799 val_loss=0.001775
+epoch=458 train_loss=0.001848 val_loss=0.001844
+epoch=459 train_loss=0.001830 val_loss=0.001722
+epoch=460 train_loss=0.001783 val_loss=0.001777
+epoch=461 train_loss=0.001778 val_loss=0.001723
+epoch=462 train_loss=0.001808 val_loss=0.001793
+epoch=463 train_loss=0.001786 val_loss=0.001779
+epoch=464 train_loss=0.001775 val_loss=0.001781
+epoch=465 train_loss=0.001768 val_loss=0.001773
+epoch=466 train_loss=0.001777 val_loss=0.001772
+epoch=467 train_loss=0.001767 val_loss=0.001785
+epoch=468 train_loss=0.001791 val_loss=0.001721
+epoch=469 train_loss=0.001769 val_loss=0.001686
+epoch=470 train_loss=0.001751 val_loss=0.001811
+epoch=471 train_loss=0.001779 val_loss=0.001817
+epoch=472 train_loss=0.001789 val_loss=0.001797
+epoch=473 train_loss=0.001854 val_loss=0.001792
+epoch=474 train_loss=0.001801 val_loss=0.001783
+epoch=475 train_loss=0.001774 val_loss=0.001718
+epoch=476 train_loss=0.001754 val_loss=0.001768
+epoch=477 train_loss=0.001749 val_loss=0.001737
+epoch=478 train_loss=0.001762 val_loss=0.001846
+epoch=479 train_loss=0.001760 val_loss=0.001812
+epoch=480 train_loss=0.001756 val_loss=0.001800
+epoch=481 train_loss=0.001779 val_loss=0.001788
+epoch=482 train_loss=0.001754 val_loss=0.001722
+epoch=483 train_loss=0.001765 val_loss=0.001710
+epoch=484 train_loss=0.001752 val_loss=0.001778
+epoch=485 train_loss=0.001747 val_loss=0.001790
+epoch=486 train_loss=0.001748 val_loss=0.001761
+epoch=487 train_loss=0.001758 val_loss=0.001772
+epoch=488 train_loss=0.001751 val_loss=0.001745
+epoch=489 train_loss=0.001739 val_loss=0.001771
+epoch=490 train_loss=0.001737 val_loss=0.001734
+epoch=491 train_loss=0.001757 val_loss=0.001762
+epoch=492 train_loss=0.001775 val_loss=0.001887
+epoch=493 train_loss=0.001812 val_loss=0.001770
+epoch=494 train_loss=0.001751 val_loss=0.001809
+epoch=495 train_loss=0.001755 val_loss=0.001835
+epoch=496 train_loss=0.001793 val_loss=0.001780
+epoch=497 train_loss=0.001760 val_loss=0.001738
+epoch=498 train_loss=0.001759 val_loss=0.001824
+epoch=499 train_loss=0.001792 val_loss=0.001775
+epoch=500 train_loss=0.001753 val_loss=0.001707
+epoch=501 train_loss=0.001739 val_loss=0.001766
+epoch=502 train_loss=0.001741 val_loss=0.001792
+epoch=503 train_loss=0.001740 val_loss=0.001780
+epoch=504 train_loss=0.001748 val_loss=0.001830
+epoch=505 train_loss=0.001765 val_loss=0.001820
+epoch=506 train_loss=0.001757 val_loss=0.001775
+epoch=507 train_loss=0.001735 val_loss=0.001799
+epoch=508 train_loss=0.001740 val_loss=0.001868
+epoch=509 train_loss=0.001768 val_loss=0.001781
+epoch=510 train_loss=0.001730 val_loss=0.001720
+epoch=511 train_loss=0.001732 val_loss=0.001710
+epoch=512 train_loss=0.001731 val_loss=0.001758
+epoch=513 train_loss=0.001742 val_loss=0.001743
+epoch=514 train_loss=0.001740 val_loss=0.001773
+epoch=515 train_loss=0.001740 val_loss=0.001738
+epoch=516 train_loss=0.001735 val_loss=0.001870
+epoch=517 train_loss=0.001748 val_loss=0.001764
+epoch=518 train_loss=0.001731 val_loss=0.001736
+epoch=519 train_loss=0.001739 val_loss=0.001663
+epoch=520 train_loss=0.001739 val_loss=0.001722
+epoch=521 train_loss=0.001732 val_loss=0.001820
+epoch=522 train_loss=0.001774 val_loss=0.001734
+epoch=523 train_loss=0.001754 val_loss=0.001760
+epoch=524 train_loss=0.001744 val_loss=0.001785
+epoch=525 train_loss=0.001727 val_loss=0.001709
+epoch=526 train_loss=0.001721 val_loss=0.001826
+epoch=527 train_loss=0.001771 val_loss=0.001848
+epoch=528 train_loss=0.001747 val_loss=0.001761
+epoch=529 train_loss=0.001729 val_loss=0.001803
+epoch=530 train_loss=0.001753 val_loss=0.001719
+epoch=531 train_loss=0.001732 val_loss=0.001709
+epoch=532 train_loss=0.001733 val_loss=0.001712
+epoch=533 train_loss=0.001721 val_loss=0.001720
+epoch=534 train_loss=0.001731 val_loss=0.001731
+epoch=535 train_loss=0.001729 val_loss=0.001694
+epoch=536 train_loss=0.001722 val_loss=0.001733
+epoch=537 train_loss=0.001727 val_loss=0.001678
+epoch=538 train_loss=0.001715 val_loss=0.001684
+epoch=539 train_loss=0.001727 val_loss=0.001767
+epoch=540 train_loss=0.001796 val_loss=0.001747
+epoch=541 train_loss=0.001758 val_loss=0.001718
+epoch=542 train_loss=0.001735 val_loss=0.001738
+epoch=543 train_loss=0.001725 val_loss=0.001710
+epoch=544 train_loss=0.001719 val_loss=0.001785
+epoch=545 train_loss=0.001741 val_loss=0.001698
+epoch=546 train_loss=0.001748 val_loss=0.001735
+epoch=547 train_loss=0.001771 val_loss=0.001752
+epoch=548 train_loss=0.001722 val_loss=0.001717
+epoch=549 train_loss=0.001725 val_loss=0.001695
+epoch=550 train_loss=0.001730 val_loss=0.001672
+epoch=551 train_loss=0.001733 val_loss=0.001712
+Early stopping triggered (best_epoch=451, best_val_loss=0.001659).

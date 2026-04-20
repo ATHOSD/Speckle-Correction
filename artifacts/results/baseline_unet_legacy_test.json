@@ -1,0 +1,23 @@
+{
+  "num_samples": 158,
+  "diffraction_vs_direct": {
+    "num_samples": 158,
+    "mse": 0.0094976249575332,
+    "pcc": 0.889817597500411,
+    "psnr": 20.31318508245073,
+    "ssim": 0.668394618019273
+  },
+  "generated_vs_direct": {
+    "num_samples": 158,
+    "mse": 0.0003827622064899158,
+    "pcc": 0.9902450087564101,
+    "psnr": 34.33981142407802,
+    "ssim": 0.9610631307469139
+  },
+  "improvement_over_diffraction": {
+    "delta_mse": 0.009114862751043284,
+    "delta_pcc": 0.10042741125599908,
+    "delta_psnr": 14.026626341627292,
+    "delta_ssim": 0.29266851272764083
+  }
+}
